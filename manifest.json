@@ -1,0 +1,10 @@
+{
+  "id": "card-extract",
+  "name": "摘卡片",
+  "version": "0.3.0",
+  "minAppVersion": "1.4.0",
+  "description": "选中文字一键摘成卡片笔记：原文不动，卡片里的链接直接跳回原来那一段。",
+  "author": "LuliYanng",
+  "isDesktopOnly": false,
+  "authorUrl": "https://github.com/LuliYanng"
+}
